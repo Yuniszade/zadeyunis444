@@ -1,7 +1,6 @@
-# Greeting Program - Version A
+# Greeting Program
 
-This project is a simple Python application that displays
-greeting messages.
+This project is a simple Python application that displays greeting messages.
 
 ## Features
 - Displays a greeting message.

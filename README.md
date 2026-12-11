@@ -1,4 +1,4 @@
-# Greeting Program
+# Greeting Program - Version A
 
 This project is a simple Python application that displays
 greeting messages.
